@@ -1,0 +1,32 @@
+Sample Document for WhatsApp Bot Testing
+
+This is a sample document that demonstrates the PDF and text file processing capabilities of the WhatsApp GPT Bot.
+
+Key Features:
+1. PDF Upload and Processing
+2. Text File Support
+3. Gemini AI Integration
+4. Document Summarization
+5. Question and Answer System
+
+Technical Details:
+- The bot can process both PDF and TXT files
+- Documents are analyzed using Google's Gemini AI
+- Text extraction uses multiple fallback methods
+- Document summaries are generated automatically
+- Users can ask questions about uploaded documents
+
+Usage Instructions:
+1. Upload a PDF or text file to the bot
+2. Wait for processing confirmation
+3. Use !ai to ask questions about the document
+4. Use !docs to see all uploaded documents
+5. Use !clear to remove all documents
+
+Example Questions:
+- What are the main topics in this document?
+- Can you summarize the key points?
+- What are the technical details mentioned?
+- How does the document processing work?
+
+This document serves as a test case for the enhanced PDF processing and Gemini integration features of the WhatsApp bot. 
